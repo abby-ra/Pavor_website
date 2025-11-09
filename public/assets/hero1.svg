@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#2c3e50" />
+      <stop offset="1" stop-color="#e67e22" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)" />
+  <g fill-opacity="0.12" fill="#fff">
+    <rect x="40" y="80" width="1200" height="120" rx="12" />
+    <rect x="140" y="220" width="1100" height="120" rx="12" />
+    <rect x="40" y="360" width="1200" height="120" rx="12" />
+  </g>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#f6a21a"/>
+      <stop offset="1" stop-color="#f06d06"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#ddd"/>
+  <rect x="320" y="140" width="960" height="620" fill="url(#g)"/>
+  <text x="380" y="360" font-size="72" fill="#fff" font-family="Arial">Shot Blast\nPaver Blocks</text>
+</svg>
